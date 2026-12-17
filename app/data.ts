@@ -298,6 +298,12 @@ export type Category =
     | "Smash Ultimate Spirits"
     | "Furry Characters"
     | "Hero Shooters"
+    | "Simulation Games"
+    | "Queer Gaming Characters"
+    | "Gaming Consoles"
+    | "Boxing Ring Smash Bros"
+    | "Mobile Games"
+    | "Newcomer Splash Art"
     | "Smash Bros Stages";
   ;
 
@@ -1452,6 +1458,263 @@ const BoxArtsCategory: CategoryMetadata = {
     ],
 };
 
+const SimulationGamesCategory: CategoryMetadata = {
+    name: "Simulation Games",
+    folder: "simulation-games",
+    examples: [
+        {
+            name: "Power Wash Simulator",
+            image: "power-wash-simulator.png",
+            alternatives: [],
+        },
+        {
+            name: "House Flipper",
+            image: "house-flipper.png",
+            alternatives: [],
+        },
+        {
+            name: "My Time at Portia",
+            image: "my-time-at-portia.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Persona",
+            image: "persona.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Tomodachi Life",
+            image: "tomodachi-life.png",
+            alternatives: [],
+        },
+        {
+            name: "Animal Crossing",
+            image: "animal-crossing.jpg",
+            alternatives: [],
+        },
+        {
+            name: "InZOI",
+            image: "inzoi.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Harvest Moon",
+            image: "harvest-moon.png",
+            alternatives: [],
+        },
+        {
+            name: "Palia",
+            image: "palia.jpeg",
+            alternatives: [],
+        },
+        {
+            name: "The Sims",
+            image: "the-sims.png",
+            alternatives: [],
+        },
+        {
+            name: "Miitopia",
+            image: "miitopia.png",
+            alternatives: [],
+        },
+        {
+            name: "Cult of the Lamb",
+            image: "cult-of-the-lamb.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Microsoft Flight Simulator",
+            image: "microsoft-flight-simulator.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Simcity",
+            image: "simcity.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Goat Simulator",
+            image: "goat-simulator.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Stardew Valley",
+            image: "stardew-valley.png",
+            alternatives: [],
+        },
+        {
+            name: "No Man's Sky",
+            image: "no-mans-sky.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Rollercoaster Tycoon",
+            image: "rollercoaster-tycoon.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Plague Inc",
+            image: "plague-inc.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Spore",
+            image: "spore.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Papers please",
+            image: "papers-please.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Overcooked",
+            image: "overcooked.jpg",
+            alternatives: [],
+        },
+        {
+            name: "MySims",
+            image: "mysims.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Euro Truck Simulator",
+            image: "euro-truck-simulator.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Pokopia",
+            image: "pokopia.png",
+            alternatives: [],
+        },
+        {
+            name: "Nintendogs",
+            image: "nintendogs.png",
+            alternatives: [],
+        },
+        {
+            name: "Cooking Mama",
+            image: "cooking-mama.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Tamagotchi",
+            image: "tamagotchi.png",
+            alternatives: [],
+        },
+        {
+            name: "Slime Rancher",
+            image: "slime-rancher.jpg",
+            alternatives: [],
+        },
+        {
+            name: "MudRunner",
+            image: "mudrunner.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Farming Simulator",
+            image: "farming-simulator.png",
+            alternatives: [],
+        },
+        {
+            name: "Supermarket Simulator",
+            image: "supermarket-simulator.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Zoo Tycoon",
+            image: "zoo-tycoon.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Frostpunk",
+            image: "frostpunk.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Mad Games Tycoon",
+            image: "mad-games-tycoon.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Cities: Skylines",
+            image: "cities-skylines.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Factorio",
+            image: "factorio.png",
+            alternatives: [],
+        },
+        {
+            name: "Oxygen Not Included",
+            image: "oxygen-not-included.png",
+            alternatives: [],
+        },
+        {
+            name: "TCG Card Shop Simulator",
+            image: "tcg-card-shop-simulator.png",
+            alternatives: [],
+        },
+        {
+            name: "Gas Station Simulator",
+            image: "gas-station-simulator.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Contraband Police",
+            image: "contraband-police.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Rimworld",
+            image: "rimworld.png",
+            alternatives: [],
+        },
+        {
+            name: "F1 Manager",
+            image: "f1-manager.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Two Point Hospital",
+            image: "two-point-hospital.png",
+            alternatives: [],
+        },
+        {
+            name: "Dyson Sphere Program",
+            image: "dyson-sphere-program.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Kerbal Space Program",
+            image: "kerbal-space-program.png",
+            alternatives: [],
+        },
+        {
+            name: "Software Inc",
+            image: "software-inc.png",
+            alternatives: [],
+        },
+        {
+            name: "Planet Zoo",
+            image: "planet-zoo.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Planet Coaster",
+            image: "planet-coaster.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Princess Maker",
+            image: "princess-maker.jpg",
+            alternatives: [],
+        },
+    ],
+};
+
 const GamingCompaniesCategory: CategoryMetadata = {
     name: "Gaming Companies",
     folder: "gaming-companies",
@@ -2213,6 +2476,263 @@ const FightingGameCharactersCategory: CategoryMetadata = {
         {
             name: "Gargos (Killer Instinct)",
             image: "gargos.png",
+            alternatives: [],
+        },
+    ],
+};
+
+const QueerGamingCharactersCategory: CategoryMetadata = {
+    name: "Queer Gaming Characters",
+    folder: "queer-gaming-characters",
+    examples: [
+        {
+            name: "Nagito",
+            image: "nagito.png",
+            alternatives: [],
+        },
+        {
+            name: "Clove",
+            image: "clove.png",
+            alternatives: [],
+        },
+        {
+            name: "Pyro",
+            image: "pyro.png",
+            alternatives: [],
+        },
+        {
+            name: "Poison",
+            image: "poison.png",
+            alternatives: [],
+        },
+        {
+            name: "Boyfriend",
+            image: "boyfriend.png",
+            alternatives: [],
+        },
+        {
+            name: "Mileena",
+            image: "mileena.png",
+            alternatives: [],
+        },
+        {
+            name: "Leo",
+            image: "leo.png",
+            alternatives: [],
+        },
+        {
+            name: "Tony",
+            image: "tony.png",
+            alternatives: [],
+        },
+        {
+            name: "Gay Tony",
+            image: "gay-tony.png",
+            alternatives: [],
+        },
+        {
+            name: "Bridget",
+            image: "bridget.png",
+            alternatives: [],
+        },
+        {
+            name: "Edelgard",
+            image: "edelgard.png",
+            alternatives: [],
+        },
+        {
+            name: "Ellie",
+            image: "ellie.png",
+            alternatives: [],
+        },
+        {
+            name: "Susie",
+            image: "susie.png",
+            alternatives: [],
+        },
+        {
+            name: "Marill",
+            image: "marill.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Undyne",
+            image: "undyne.png",
+            alternatives: [],
+        },
+        {
+            name: "Madeline",
+            image: "madeline.png",
+            alternatives: [],
+        },
+        {
+            name: "Sim",
+            image: "sim.png",
+            alternatives: [],
+        },
+        {
+            name: "Noelle Holiday",
+            image: "noelle-holiday.png",
+            alternatives: [],
+        },
+        {
+            name: "Max Caulfiend",
+            image: "max-caulfield.jpeg",
+            alternatives: [],
+        },
+        {
+            name: "Alphys",
+            image: "alphys.png",
+            alternatives: [],
+        },
+        {
+            name: "Birdo",
+            image: "birdo.png",
+            alternatives: [],
+        },
+        {
+            name: "Vi",
+            image: "vi.png",
+            alternatives: [],
+        },
+        {
+            name: "Zagreus",
+            image: "zagreus.png",
+            alternatives: [],
+        },
+        {
+            name: "Jimmy Hopkins",
+            image: "jimmy-hopkins.png",
+            alternatives: [],
+        },
+        {
+            name: "Caitlyn",
+            image: "caitlyn.png",
+            alternatives: [],
+        },
+        {
+            name: "Vivian",
+            image: "vivian.png",
+            alternatives: [],
+        },
+        {
+            name: "Frisk",
+            image: "frisk.png",
+            alternatives: [],
+        },
+        {
+            name: "Trevor",
+            image: "trevor.png",
+            alternatives: [],
+        },
+        {
+            name: "Pocket",
+            image: "pocket.png",
+            alternatives: [],
+        },
+        {
+            name: "A",
+            image: "a.png",
+            alternatives: [],
+        },
+        {
+            name: "Joker",
+            image: "joker.png",
+            alternatives: [],
+        },
+        {
+            name: "Tracer",
+            image: "tracer.png",
+            alternatives: [],
+        },
+        {
+            name: "Flea",
+            image: "flea.png",
+            alternatives: [],
+        },
+        {
+            name: "Ash",
+            image: "ash.png",
+            alternatives: [],
+        },
+        {
+            name: "Mature",
+            image: "mature.png",
+            alternatives: [],
+        },
+        {
+            name: "Raze",
+            image: "raze.png",
+            alternatives: [],
+        },
+        {
+            name: "Chromie",
+            image: "chromie.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Jean Armstrong",
+            image: "jean-armstrong.png",
+            alternatives: [],
+        },
+        {
+            name: "Tangle the Lemur",
+            image: "tangle-the-lemur.png",
+            alternatives: [],
+        },
+        {
+            name: "Ladiva",
+            image: "ladiva.png",
+            alternatives: [],
+        },
+        {
+            name: "Soldier: 76",
+            image: "soldier-76.png",
+            alternatives: [],
+        },
+        {
+            name: "Volgin",
+            image: "volgin.png",
+            alternatives: [],
+        },
+        {
+            name: "Sander Cohen",
+            image: "sander-cohen.png",
+            alternatives: [],
+        },
+        {
+            name: "Jo",
+            image: "jo.png",
+            alternatives: [],
+        },
+        {
+            name: "David King",
+            image: "david-king.png",
+            alternatives: [],
+        },
+        {
+            name: "Serenade.exe",
+            image: "serenade-exe.png",
+            alternatives: [],
+        },
+        {
+            name: "Gregg Lee",
+            image: "gregg-lee.png",
+            alternatives: [],
+        },
+        {
+            name: "Magypsies",
+            image: "magypsies.png",
+            alternatives: [],
+        },
+        {
+            name: "Kim Kitsuragi",
+            image: "kim-kitsuragi.png",
+            alternatives: [],
+        },
+        {
+            name: "Bloodhound",
+            image: "bloodhound.png",
             alternatives: [],
         },
     ],
@@ -3513,6 +4033,258 @@ const PeopleInGamingCategory: CategoryMetadata = {
     ],
 };
 
+const MobileGamesCategory: CategoryMetadata = {
+    name: "Mobile Games",
+    folder: "mobile-games",
+    examples: [
+        {
+            name: "Roblox",
+            image: "roblox.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Cut The Rope",
+            image: "cut-the-rope.jpeg",
+            alternatives: [],
+        },
+        {
+            name: "Final Fantasy XV: A New Empire",
+            image: "final-fantasy-xv-a-new-empire.png",
+            alternatives: [],
+        },
+        {
+            name: "Candy Crush",
+            image: "candy-crush.jpg",
+            alternatives: [],
+        },
+        {
+            name: "RAID: Shadow Legends",
+            image: "raid-shadow-legends.png",
+            alternatives: [],
+        },
+        {
+            name: "Runescape",
+            image: "runescape.png",
+            alternatives: [],
+        },
+        {
+            name: "Pokemon Go",
+            image: "pokemon-go.png",
+            alternatives: [],
+        },
+        {
+            name: "Flappy Bird",
+            image: "flappy-bird.png",
+            alternatives: [],
+        },
+        {
+            name: "Mario Kart Tour",
+            image: "mario-kart-tour.png",
+            alternatives: [],
+        },
+        {
+            name: "Fruit Ninja",
+            image: "fruit-ninja.png",
+            alternatives: [],
+        },
+        {
+            name: "Call of Duty: Mobile",
+            image: "call-of-duty-mobile.png",
+            alternatives: [],
+        },
+        {
+            name: "Super Mario Run",
+            image: "super-mario-run.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Angry Birds",
+            image: "angry-birds.png",
+            alternatives: [],
+        },
+        {
+            name: "Sonic Dash",
+            image: "sonic-dash.png",
+            alternatives: [],
+        },
+        {
+            name: "PUBG Mobile",
+            image: "pubg-mobile.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Slay the Spire",
+            image: "slay-the-spire.png",
+            alternatives: [],
+        },
+        {
+            name: "Subway Surfers",
+            image: "subway-surfers.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Clash of Clans",
+            image: "clash-of-clans.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Plants vs Zombies",
+            image: "plants-vs-zombies.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Genshin Impact",
+            image: "genshin-impact.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Bloons TD 6",
+            image: "bloons-td-6.png",
+            alternatives: [],
+        },
+        {
+            name: "Free Fire",
+            image: "free-fire.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Jetpack Joyride",
+            image: "jetpack-joyride.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Clash Royale",
+            image: "clash-royale.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Doodle Jump",
+            image: "doodle-jump.png",
+            alternatives: [],
+        },
+        {
+            name: "Terraria",
+            image: "terraria.png",
+            alternatives: [],
+        },
+        {
+            name: "Rise Up",
+            image: "rise-up.png",
+            alternatives: [],
+        },
+        {
+            name: "Fate Grand Order",
+            image: "fate-grand-order.png",
+            alternatives: [],
+        },
+        {
+            name: "Marvel Avengers Alliance",
+            image: "marvel-avengers-alliance.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Temple Run",
+            image: "temple-run.png",
+            alternatives: [],
+        },
+        {
+            name: "One Piece Treasure Cruise",
+            image: "one-piece-treasure-cruise.png",
+            alternatives: [],
+        },
+        {
+            name: "Arena of Valor",
+            image: "arena-of-valor.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Homescapes",
+            image: "homescapes.png",
+            alternatives: [],
+        },
+        {
+            name: "The Battle Cats",
+            image: "the-battle-cats.png",
+            alternatives: [],
+        },
+        {
+            name: "Guns of Boom",
+            image: "guns-of-boom.png",
+            alternatives: [],
+        },
+        {
+            name: "Helix Jump",
+            image: "helix-jump.png",
+            alternatives: [],
+        },
+        {
+            name: "EA SPORTS FC Soccer Mobile",
+            image: "ea-sports-fc-soccer-mobile.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Drag Racing",
+            image: "drag-racing.png",
+            alternatives: [],
+        },
+        {
+            name: "Gardenscapes",
+            image: "gardenscapes.png",
+            alternatives: [],
+        },
+        {
+            name: "Puzzles & Dragons",
+            image: "puzzles-and-dragons.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Swordigo",
+            image: "swordigo.png",
+            alternatives: [],
+        },
+        {
+            name: "Ice Age Village",
+            image: "ice-age-village.jpeg",
+            alternatives: [],
+        },
+        {
+            name: "Knives Out",
+            image: "knives-out.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Ludo King",
+            image: "ludo-king.png",
+            alternatives: [],
+        },
+        {
+            name: "The Simpsons Tapped Out",
+            image: "the-simpsons-tapped-out.png",
+            alternatives: [],
+        },
+        {
+            name: "Flow Free",
+            image: "flow-free.png",
+            alternatives: [],
+        },
+        {
+            name: "2048",
+            image: "2048.png",
+            alternatives: [],
+        },
+        {
+            name: "Township",
+            image: "township.png",
+            alternatives: [],
+        },
+        {
+            name: "Wordscapes",
+            image: "wordscapes.png",
+            alternatives: [],
+        },
+    ],
+};
+
 const HeroShootersCategory: CategoryMetadata = {
     name: "Hero Shooters",
     folder: "hero-shooters",
@@ -4019,6 +4791,778 @@ const SmashBrosStagesCategory: CategoryMetadata = {
             image: "garreg-mach-monastery.jpg",
             alternatives: [],
         },
+    ],
+};
+
+const BoxingRingSmashBrosCategory: CategoryMetadata = {
+    name: "Boxing Ring Smash Bros",
+    folder: "boxing-ring-smash-bros",
+    examples: [
+        {
+            name: "Donkey Kong",
+            image: "donkey-kong.png",
+            alternatives: [],
+        },
+        {
+            name: "Sora",
+            image: "sora.png",
+            alternatives: [],
+        },
+        {
+            name: "Villager",
+            image: "villager.png",
+            alternatives: [],
+        },
+        {
+            name: "Bowser",
+            image: "bowser.png",
+            alternatives: [],
+        },
+        {
+            name: "Mario",
+            image: "mario.png",
+            alternatives: [],
+        },
+        {
+            name: "Palutena",
+            image: "palutena.png",
+            alternatives: [],
+        },
+        {
+            name: "Mii Swordfighter",
+            image: "mii-swordfighter.png",
+            alternatives: [],
+        },
+        {
+            name: "Joker",
+            image: "joker.png",
+            alternatives: [],
+        },
+        {
+            name: "Daisy",
+            image: "daisy.png",
+            alternatives: [],
+        },
+        {
+            name: "Ganondorf",
+            image: "ganondorf.png",
+            alternatives: [],
+        },
+        {
+            name: "Link",
+            image: "link.png",
+            alternatives: [],
+        },
+        {
+            name: "Mii Brawler",
+            image: "mii-brawler.png",
+            alternatives: [],
+        },
+        {
+            name: "Pokemon Trainer",
+            image: "pokemon-trainer.png",
+            alternatives: [],
+        },
+        {
+            name: "Bowser Junior",
+            image: "bowser-jr.png",
+            alternatives: [],
+        },
+        {
+            name: "Ice Climbers",
+            image: "ice-climbers.png",
+            alternatives: [],
+        },
+        {
+            name: "Pit",
+            image: "pit.png",
+            alternatives: [],
+        },
+        {
+            name: "Sephiroth",
+            image: "sephiroth.png",
+            alternatives: [],
+        },
+        {
+            name: "Inkling",
+            image: "inkling.png",
+            alternatives: [],
+        },
+        {
+            name: "Young Link",
+            image: "young-link.png",
+            alternatives: [],
+        },
+        {
+            name: "Kazuya",
+            image: "kazuya.png",
+            alternatives: [],
+        },
+        {
+            name: "Chrom",
+            image: "chrom.png",
+            alternatives: [],
+        },
+        {
+            name: "Falco",
+            image: "falco.png",
+            alternatives: [],
+        },
+        {
+            name: "King Dedede",
+            image: "king-dedede.png",
+            alternatives: [],
+        },
+        {
+            name: "Pichu",
+            image: "pichu.png",
+            alternatives: [],
+        },
+        {
+            name: "Snake",
+            image: "snake.png",
+            alternatives: [],
+        },
+        {
+            name: "Roy",
+            image: "roy.png",
+            alternatives: [],
+        },
+        {
+            name: "Yoshi",
+            image: "yoshi.png",
+            alternatives: [],
+        },
+        {
+            name: "Dark Pit",
+            image: "dark-pit.png",
+            alternatives: [],
+        },
+        {
+            name: "Ike",
+            image: "ike.png",
+            alternatives: [],
+        },
+        {
+            name: "Lucas",
+            image: "lucas.png",
+            alternatives: [],
+        },
+        {
+            name: "Sonic",
+            image: "sonic.png",
+            alternatives: [],
+        },
+        {
+            name: "Dr. Mario",
+            image: "dr-mario.png",
+            alternatives: [],
+        },
+        {
+            name: "Luigi",
+            image: "luigi.png",
+            alternatives: [],
+        },
+        {
+            name: "Banjo & Kazooie",
+            image: "banjo-and-kazooie.png",
+            alternatives: [],
+        },
+        {
+            name: "Simon Belmont",
+            image: "simon-belmont.png",
+            alternatives: [],
+        },
+        {
+            name: "Diddy Kong",
+            image: "diddy-kong.png",
+            alternatives: [],
+        },
+        {
+            name: "Byleth",
+            image: "byleth.png",
+            alternatives: [],
+        },
+        {
+            name: "Greninja",
+            image: "greninja.png",
+            alternatives: [],
+        },
+        {
+            name: "Ridley",
+            image: "ridley.png",
+            alternatives: [],
+        },
+        {
+            name: "Little Mac",
+            image: "little-mac.png",
+            alternatives: [],
+        },
+        {
+            name: "Lucina",
+            image: "lucina.png",
+            alternatives: [],
+        },
+        {
+            name: "Incineroar",
+            image: "incineroar.png",
+            alternatives: [],
+        },
+        {
+            name: "Cloud",
+            image: "cloud.png",
+            alternatives: [],
+        },
+        {
+            name: "Terry Bogard",
+            image: "terry-bogard.png",
+            alternatives: [],
+        },
+        {
+            name: "Captain Falcon",
+            image: "captain-falcon.png",
+            alternatives: [],
+        },
+        {
+            name: "Ken",
+            image: "ken.png",
+            alternatives: [],
+        },
+        {
+            name: "Hero",
+            image: "hero.png",
+            alternatives: [],
+        },
+        {
+            name: "Pac-Man",
+            image: "pac-man.png",
+            alternatives: [],
+        },
+        {
+            name: "King K. Rool",
+            image: "king-k-rool.png",
+            alternatives: [],
+        },
+        {
+            name: "Shulk",
+            image: "shulk.png",
+            alternatives: [],
+        },
+    ],
+};
+
+const GamingConsolesCategory: CategoryMetadata = {
+    name: "Gaming Consoles",
+    folder: "gaming-consoles",
+    examples: [
+        {
+            name: "SNES",
+            image: "snes.png",
+            alternatives: ["Super Nintendo"],
+        },
+        {
+            name: "Nintendo 64",
+            image: "nintendo-64.png",
+            alternatives: [],
+        },
+        {
+            name: "PlayStation",
+            image: "playstation-1.png",
+            alternatives: [],
+        },
+        {
+            name: "Nintendo Gamecube",
+            image: "gamecube.png",
+            alternatives: [],
+        },
+        {
+            name: "XBox Series X",
+            image: "xbox-series-x.png",
+            alternatives: [],
+        },
+        {
+            name: "XBox 360",
+            image: "xbox-360.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Sega Genesis",
+            image: "sega-genesis.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Game Boy Advance SP",
+            image: "game-boy-advance-sp.png",
+            alternatives: [],
+        },
+        {
+            name: "PlayStation 2",
+            image: "playstation-2.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Game Boy Color",
+            image: "game-boy-color.png",
+            alternatives: [],
+        },
+        {
+            name: "Game Boy",
+            image: "game-boy.png",
+            alternatives: [],
+        },
+        {
+            name: "Game Boy Advance",
+            image: "game-boy-advance.png",
+            alternatives: [],
+        },
+        {
+            name: "PlayStation 4",
+            image: "playstation-4.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Nintendo Wii",
+            image: "wii.png",
+            alternatives: [],
+        },
+        {
+            name: "XBox",
+            image: "xbox.png",
+            alternatives: [],
+        },
+        {
+            name: "PlayStation Vita",
+            image: "playstation-vita.png",
+            alternatives: [],
+        },
+        {
+            name: "Nintendo 3DS",
+            image: "nintendo-3ds.png",
+            alternatives: [],
+        },
+        {
+            name: "PlayStation 3",
+            image: "playstation-3.jpeg",
+            alternatives: [],
+        },
+        {
+            name: "Nintendo Switch 2",
+            image: "switch-2.png",
+            alternatives: [],
+        },
+        {
+            name: "XBox One",
+            image: "xbox-one.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Atari Home Pong",
+            image: "atari-home-pong.jpg",
+            alternatives: ["Pong"],
+        },
+        {
+            name: "NES",
+            image: "nes.png",
+            alternatives: ["Nintendo Entertainment System"],
+        },
+        {
+            name: "Nintendo DS",
+            image: "nintendo-ds.png",
+            alternatives: [],
+        },
+        {
+            name: "PlayStation Portable",
+            image: "psp.png",
+            alternatives: ["PSP"],
+        },
+        {
+            name: "Switch",
+            image: "switch.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Dreamcast",
+            image: "dreamcast.png",
+            alternatives: [],
+        },
+        {
+            name: "Nintendo Wii U",
+            image: "wii-u.png",
+            alternatives: [],
+        },
+        {
+            name: "Sega Saturn",
+            image: "sega-saturn.png",
+            alternatives: [],
+        },
+        {
+            name: "Famicom",
+            image: "famicom.png",
+            alternatives: [],
+        },
+        {
+            name: "PlayStation 5",
+            image: "playstation-5.png",
+            alternatives: [],
+        },
+        {
+            name: "LeapTV",
+            image: "leaptv.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Atari Lynx",
+            image: "atari-lynx.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Pokemon Mini",
+            image: "pokemon-mini.png",
+            alternatives: [],
+        },
+        {
+            name: "Ayn Thor",
+            image: "ayn-thor.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Game Gear",
+            image: "game-gear.png",
+            alternatives: [],
+        },
+        {
+            name: "Steam Machine",
+            image: "steam-machine.jpg",
+            alternatives: [],
+        },
+        {
+            name: "CD-i",
+            image: "cd-i.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Commodore 64",
+            image: "commodore-64.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Atari Jaguar",
+            image: "atari-jaguar.png",
+            alternatives: [],
+        },
+        {
+            name: "Intellivision",
+            image: "intellivision.png",
+            alternatives: [],
+        },
+        {
+            name: "New Nintendo 2DS XL",
+            image: "new-nintendo-2ds-xl.png",
+            alternatives: [],
+        },
+        {
+            name: "Zeebo",
+            image: "zeebo.jpg",
+            alternatives: [],
+        },
+        {
+            name: "ROG Ally",
+            image: "rog-ally.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Game & Watch",
+            image: "game-and-watch.png",
+            alternatives: [],
+        },
+        {
+            name: "Game Boy Micro",
+            image: "game-boy-micro.png",
+            alternatives: [],
+        },
+        {
+            name: "Neo Geo",
+            image: "neo-geo.png",
+            alternatives: [],
+        },
+        {
+            name: "Virtual Boy",
+            image: "virtual-boy.png",
+            alternatives: [],
+        },
+        {
+            name: "Steam Deck",
+            image: "steam-deck.png",
+            alternatives: [],
+        },
+        {
+            name: "Nvidia Shield Portable",
+            image: "nvidia-shield-portable.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Color TV Game",
+            image: "color-tv-game.jpg",
+            alternatives: [],
+        },
+    ],
+};
+
+const NewcomerSplashArtCategory: CategoryMetadata = {
+    name: "Newcomer Splash Art",
+    folder: "newcomer-splash-art",
+    examples: [
+        {
+            name: "Ridley",
+            image: "ridley.png",
+            alternatives: [],
+        },
+        {
+            name: "Rosalina & Luma",
+            image: "rosalina-and-luma.png",
+            alternatives: [],
+        },
+        {
+            name: "Terry",
+            image: "terry.png",
+            alternatives: [],
+        },
+        {
+            name: "Corrin",
+            image: "corrin.png",
+            alternatives: [],
+        },
+        {
+            name: "King K. Rool",
+            image: "king-k-rool.png",
+            alternatives: [],
+        },
+        {
+            name: "Shulk",
+            image: "shulk.png",
+            alternatives: [],
+        },
+        {
+            name: "Sephiroth",
+            image: "sephiroth.png",
+            alternatives: [],
+        },
+        {
+            name: "Lucina",
+            image: "lucina.png",
+            alternatives: [],
+        },
+        {
+            name: "Ryu",
+            image: "ryu.png",
+            alternatives: [],
+        },
+        {
+            name: "Villager",
+            image: "villager.png",
+            alternatives: [],
+        },
+        {
+            name: "Sora",
+            image: "sora.png",
+            alternatives: [],
+        },
+        {
+            name: "Pyra",
+            image: "pyra.png",
+            alternatives: [],
+        },
+        {
+            name: "Richter",
+            image: "richter.png",
+            alternatives: [],
+        },
+        {
+            name: "Joker",
+            image: "joker.png",
+            alternatives: [],
+        },
+        {
+            name: "Simon",
+            image: "simon.png",
+            alternatives: [],
+        },
+        {
+            name: "Alex",
+            image: "alex.png",
+            alternatives: [],
+        },
+        {
+            name: "Robin",
+            image: "robin.png",
+            alternatives: [],
+        },
+        {
+            name: "Yoshi",
+            image: "yoshi.png",
+            alternatives: [],
+        },
+        {
+            name: "Banjo & Kazooie",
+            image: "banjo-and-kazooie.png",
+            alternatives: [],
+        },
+        {
+            name: "Pac-Man",
+            image: "pac-man.png",
+            alternatives: [],
+        },
+        {
+            name: "Isabelle",
+            image: "isabelle.png",
+            alternatives: [],
+        },
+        {
+            name: "Wii Fit Trainer",
+            image: "wii-fit-trainer.png",
+            alternatives: [],
+        },
+        {
+            name: "Incineroar",
+            image: "incineroar.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Enderman",
+            image: "enderman.png",
+            alternatives: [],
+        },
+        {
+            name: "Zombie",
+            image: "zombie.png",
+            alternatives: [],
+        },
+        {
+            name: "Zero Suit Samus",
+            image: "zero-suit-samus.png",
+            alternatives: [],
+        },
+        {
+            name: "Lucas",
+            image: "lucas.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Sheik",
+            image: "sheik.png",
+            alternatives: [],
+        },
+        {
+            name: "Byleth",
+            image: "byleth.png",
+            alternatives: [],
+        },
+        {
+            name: "Piranha Plant",
+            image: "piranha-plant.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Bayonetta",
+            image: "bayonetta.png",
+            alternatives: [],
+        },
+        {
+            name: "Hero",
+            image: "hero.png",
+            alternatives: [],
+        },
+        {
+            name: "Little Mac",
+            image: "little-mac.png",
+            alternatives: [],
+        },
+        {
+            name: "Ken",
+            image: "ken.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Duck Hunt",
+            image: "duck-hunt.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Min Min",
+            image: "min-min.png",
+            alternatives: [],
+        },
+        {
+            name: "Palutena",
+            image: "palutena.png",
+            alternatives: [],
+        },
+        {
+            name: "Cloud",
+            image: "cloud.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Mewtwo",
+            image: "mewtwo.png",
+            alternatives: [],
+        },
+        {
+            name: "Greninja",
+            image: "greninja.png",
+            alternatives: [],
+        },
+        {
+            name: "Kazuya",
+            image: "kazuya.png",
+            alternatives: [],
+        },
+        {
+            name: "Steve",
+            image: "steve.png",
+            alternatives: [],
+        },
+        {
+            name: "Mythra",
+            image: "mythra.png",
+            alternatives: [],
+        },
+        {
+            name: "Roy",
+            image: "roy.png",
+            alternatives: [],
+        },
+        {
+            name: "Charizard",
+            image: "charizard.png",
+            alternatives: [],
+        },
+        {
+            name: "Bowser Jr.",
+            image: "bowser-jr.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Geno",
+            image: "geno.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Lincoln",
+            image: "lincoln.png",
+            alternatives: [],
+        },
+        {
+            name: "Elijah Wood",
+            image: "elijah-wood.png",
+            alternatives: [],
+        },
+        {
+            name: "Ice T",
+            image: "ice-t.png",
+            alternatives: [],
+        },
+
     ],
 };
 
@@ -16141,5 +17685,11 @@ export const CATEGORY_METADATA: Record<Category, CategoryMetadata> = {
     "Smash Ultimate Spirits": SmashUltimateSpiritsCategory,
     "Furry Characters": FurryCharactersCategory,
     "Hero Shooters": HeroShootersCategory,
+    "Simulation Games": SimulationGamesCategory,
+    "Queer Gaming Characters": QueerGamingCharactersCategory,
+    "Gaming Consoles": GamingConsolesCategory,
+    "Boxing Ring Smash Bros": BoxingRingSmashBrosCategory,
+    "Mobile Games": MobileGamesCategory,
+    "Newcomer Splash Art": NewcomerSplashArtCategory,
     "Smash Bros Stages": SmashBrosStagesCategory
 };
