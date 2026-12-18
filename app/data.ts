@@ -271,12 +271,14 @@ export type Category =
   | "Apps"
   | "Pool Equipment"
   */
-    | "Time Tables"
+  /*
+  | "Time Tables"
   | "Fruits"
-  | "Valorant"
-  | "Minecraft"
   | "Video Game Characters"
   | "Video Games"
+  */
+  | "Valorant"
+  | "Minecraft"
   | "Pokemon"
   | "Box Arts"
     | "Smash Bros Specials"
@@ -304,6 +306,8 @@ export type Category =
     | "Boxing Ring Smash Bros"
     | "Mobile Games"
     | "Newcomer Splash Art"
+    | "Movies in Videogames"
+    | "Gaming Villains"
     | "Smash Bros Stages";
   ;
 
@@ -2224,6 +2228,263 @@ const SmashUltimateSpiritsCategory: CategoryMetadata = {
     ],
 };
 
+const GamingVillainsCategory: CategoryMetadata = {
+    name: "Gaming Villains",
+    folder: "gaming-villains",
+    examples: [
+        {
+            name: "M. Bison",
+            image: "m-bison.png",
+            alternatives: [],
+        },
+        {
+            name: "GLaDOS",
+            image: "glados.png",
+            alternatives: [],
+        },
+        {
+            name: "Dr. Willy",
+            image: "dr-willy.png",
+            alternatives: [],
+        },
+        {
+            name: "Ares",
+            image: "ares.png",
+            alternatives: [],
+        },
+        {
+            name: "King Boo",
+            image: "king-boo.png",
+            alternatives: [],
+        },
+        {
+            name: "Kamek",
+            image: "kamek.png",
+            alternatives: [],
+        },
+        {
+            name: "Blue",
+            image: "blue.png",
+            alternatives: [],
+        },
+        {
+            name: "Wii U Barbara",
+            image: "wii-u-barbara.png",
+            alternatives: [],
+        },
+        {
+            name: "Pyramid Head",
+            image: "pyramid-head.png",
+            alternatives: [],
+        },
+        {
+            name: "Mike Tyson",
+            image: "mike-tyson.png",
+            alternatives: [],
+        },
+        {
+            name: "Ganondorf",
+            image: "ganondorf.png",
+            alternatives: [],
+        },
+        {
+            name: "Diablo",
+            image: "diablo.png",
+            alternatives: [],
+        },
+        {
+            name: "Monika",
+            image: "monika.png",
+            alternatives: [],
+        },
+        {
+            name: "Professor Gerald Robotnik",
+            image: "professor-gerald-robotnik.png",
+            alternatives: ["Robotnik"],
+        },
+        {
+            name: "Big Boss (Snake)",
+            image: "big-boss-snake.png",
+            alternatives: [],
+        },
+        {
+            name: "Dr. Neo Cortex",
+            image: "dr-neo-cortex.png",
+            alternatives: [],
+        },
+        {
+            name: "Xemnas",
+            image: "xemnas.png",
+            alternatives: [],
+        },
+        {
+            name: "Shao Kahn",
+            image: "shao-kahn.png",
+            alternatives: [],
+        },
+        {
+            name: "Albert Wesker",
+            image: "albert-wesker.png",
+            alternatives: [],
+        },
+        {
+            name: "Dracula",
+            image: "dracula.png",
+            alternatives: [],
+        },
+        {
+            name: "Heihachi Mishima",
+            image: "heihachi-mishima.png",
+            alternatives: [],
+        },
+        {
+            name: "Sovereign",
+            image: "sovereign.png",
+            alternatives: [],
+        },
+        {
+            name: "Rais",
+            image: "rais.png",
+            alternatives: [],
+        },
+        {
+            name: "Junko Enoshima",
+            image: "junko-enoshima.png",
+            alternatives: [],
+        },
+        {
+            name: "The Red Girls",
+            image: "the-red-girls.png",
+            alternatives: [],
+        },
+        {
+            name: "Hikawa",
+            image: "hikawa.png",
+            alternatives: [],
+        },
+        {
+            name: "Griffon",
+            image: "griffon.png",
+            alternatives: [],
+        },
+        {
+            name: "Metroid Prime",
+            image: "metroid-prime.png",
+            alternatives: [],
+        },
+        {
+            name: "Gol Acheron",
+            image: "gol-acheron.png",
+            alternatives: [],
+        },
+        {
+            name: "Gabriel Roman",
+            image: "gabriel-roman.png",
+            alternatives: [],
+        },
+        {
+            name: "Redd",
+            image: "redd.png",
+            alternatives: [],
+        },
+        {
+            name: "Arthur Edwards",
+            image: "arthur-edwards.png",
+            alternatives: [],
+        },
+        {
+            name: "Ardyn Izunia",
+            image: "ardyn-izunia.png",
+            alternatives: [],
+        },
+        {
+            name: "Revenant",
+            image: "revenant.png",
+            alternatives: [],
+        },
+        {
+            name: "Donald Morden",
+            image: "donald-morden.png",
+            alternatives: [],
+        },
+        {
+            name: "Mithos Yggdrasill",
+            image: "mithos-yggdrasill.png",
+            alternatives: [],
+        },
+        {
+            name: "Magolor",
+            image: "magolor.png",
+            alternatives: [],
+        },
+        {
+            name: "Amalthus",
+            image: "amalthus.png",
+            alternatives: [],
+        },
+        {
+            name: "Arthas (The Lich King)",
+            image: "arthas-lich-king.png",
+            alternatives: [],
+        },
+        {
+            name: "The Enchantress",
+            image: "the-enchantress.png",
+            alternatives: [],
+        },
+        {
+            name: "Pagan Min",
+            image: "pagan-min.png",
+            alternatives: [],
+        },
+        {
+            name: "Providence",
+            image: "providence.png",
+            alternatives: [],
+        },
+        {
+            name: "Ultima",
+            image: "ultima.png",
+            alternatives: [],
+        },
+        {
+            name: "Hades",
+            image: "hades.png",
+            alternatives: [],
+        },
+        {
+            name: "Jack of Blades",
+            image: "jack-of-blades.png",
+            alternatives: [],
+        },
+        {
+            name: "Smithy",
+            image: "smithy.png",
+            alternatives: [],
+        },
+        {
+            name: "Makarov (The Archer)",
+            image: "makarov-the-archer.png",
+            alternatives: [],
+        },
+        {
+            name: "Kirie Himuro",
+            image: "kirie-himuro.png",
+            alternatives: [],
+        },
+        {
+            name: "Volo",
+            image: "volo.png",
+            alternatives: [],
+        },
+        {
+            name: "Inferno (Soul Edge)",
+            image: "inferno-soul-edge.png",
+            alternatives: [],
+        },
+    ],
+};
+
 const FightingGameCharactersCategory: CategoryMetadata = {
     name: "Fighting Game Characters",
     folder: "fighting-game-characters",
@@ -2518,226 +2779,222 @@ const MoviesInVideogamesCategory: CategoryMetadata = {
         {
             name: "Phineas and Ferb: Across the 2nd Dimension",
             image: "phineas-and-ferb-across-the-2nd-dimension.jpg",
+            alternatives: ["Phineas and Ferb"],
+        },
+        {
+            name: "Rambo",
+            image: "rambo.png",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Puss in Boots",
+            image: "puss-in-boots.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Alice in Wonderland",
+            image: "alice-in-wonderland.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Robots",
+            image: "robots.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "TMNT",
+            image: "tmnt.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Batman the Videogame",
+            image: "batman-the-video-game.png",
+            alternatives: ["Batman"],
+        },
+        {
+            name: "Catwoman",
+            image: "catwoman.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Ice Age 2: The Meltdown",
+            image: "ice-age-2-the-meltdown.png",
+            alternatives: ["Ice Age"],
+        },
+        {
+            name: "Transformers the Game",
+            image: "transformers-the-game.jpg",
+            alternatives: ["Transformers"],
+        },
+        {
+            name: "Fantastic Four: Rise of the Silver Surfer",
+            image: "fantastic-four-rise-of-the-silver-surfer.jpg",
+            alternatives: ["Fantastic Four"],
+        },
+        {
+            name: "The Addams Family",
+            image: "the-addams-family.png",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Robocop 2",
+            image: "robocop-2.jpg",
+            alternatives: ["Robocop"],
+        },
+        {
+            name: "Alvin and the Chipmunks: Chipwrecked",
+            image: "alvin-and-the-chipmunks-chipwrecked.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Megamind Ultimate Showdown",
+            image: "megamind-ultimate-showdown.jpg",
+            alternatives: ["Megamind"],
+        },
+        {
+            name: "Muppet Treasure Island",
+            image: "muppet-treasure-island.jpg",
+            alternatives: ["Muppets"],
+        },
+        {
+            name: "Spongebob Heropants",
+            image: "spongebob-heropants.jpg",
+            alternatives: ["Spongebob"],
+        },
+        {
+            name: "The Lion King 1 1/2",
+            image: "the-lion-king-1-1-2.jpg",
+            alternatives: ["The Lion King"],
+        },
+        {
+            name: "Spider-Man 2",
+            image: "spider-man-2.png",
+            alternatives: ["Spider-Man"],
+        },
+        {
+            name: "Space Jam: A New Legacy",
+            image: "space-jam-a-new-legacy.jpg",
+            alternatives: ["Space Jam"],
+        },
+        {
+            name: "Toy Story",
+            image: "toy-story.png",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Wall-E",
+            image: "wall-e.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Nacho Libre",
+            image: "nacho-libre.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Top Gun: Firestorm",
+            image: "top-gun-firestorm.jpg",
+            alternatives: ["Top Gun"],
+        },
+        {
+            name: "Kick Ass 2",
+            image: "kick-ass-2.jpg",
+            alternatives: ["Kick Ass"],
+        },
+        {
+            name: "Indiana Jones and the Temple of Doom",
+            image: "indiana-jones-and-the-temple-of-doom.png",
+            alternatives: ["Indiana Jones"],
+        },
+        {
+            name: "Blade II",
+            image: "blade-ii.jpg",
+            alternatives: ["Blade"],
+        },
+        {
+            name: "Dragon: The Bruce Lee Story",
+            image: "dragon-the-bruce-lee-story.jpg",
+            alternatives: ["Bruce Lee"],
+        },
+        {
+            name: "Star Trek Generations",
+            image: "star-trek-generations.jpg",
+            alternatives: ["Star Trek"],
+        },
+        {
+            name: "Dragonball Evolution",
+            image: "dragonball-evolution.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Aliens: Colonial Marines",
+            image: "aliens-colonial-marines.jpg",
+            alternatives: ["Aliens"],
+        },
+        {
+            name: "R.I.P.D. The Game",
+            image: "ripd-the-game.jpg",
+            alternatives: ["R.I.P.D"],
+        },
+        {
+            name: "Little Nicky",
+            image: "little-nicky.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "300: March to Glory",
+            image: "300-march-to-glory.png",
+            alternatives: ["300"],
+        },
+        {
+            name: "Chicken Run",
+            image: "chicken-run.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "Legend of the Guardians: The Owls of Ga'Hoole",
+            image: "legend-of-the-guardians-the-owls-of-gahoole.png",
+            alternatives: ["Legend of the Guardians"],
+        },
+        {
+            name: "Madagascar: Operation Penguin",
+            image: "madagascar-operation-penguin.jpg",
+            alternatives: ["Madagascar"],
+        },
+        {
+            name: "Pirates of the Caribbean: The Curse of the Black Pearl",
+            image: "pirates-of-the-caribbean-the-curse-of-the-black-pearl.png",
+            alternatives: ["Pirates of the Caribbean"],
+        },
+        {
+            name: "Rango",
+            image: "rango.png",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
+            name: "The Ant Bully",
+            image: "the-ant-bully.jpg",
             alternatives: [],
         },
         {
-            name: "",
-            image: ".png",
-            alternatives: [],
+            name: "The Lord of the Rings: The Two Towers",
+            image: "the-lord-of-the-rings-the-two-towers.jpg",
+            alternatives: ["The Lord of the Rings"],
         },
         {
-            name: "",
-            image: ".png",
-            alternatives: [],
+            name: "The Mummy: Tomb of the Dragon Emperor",
+            image: "the-mummy-tomb-of-the-dragon-emperor.jpg",
+            alternatives: ["The Mummy"],
         },
         {
-            name: "",
-            image: ".png",
-            alternatives: [],
+            name: "The Scorpion King: Rise of the Akkadian",
+            image: "the-scorpion-king-rise-of-the-akkadian.jpg",
+            alternatives: ["The Scorpion King"],
         },
         {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-            {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
-        },
-        {
-            name: "",
-            image: ".png",
-            alternatives: [],
+            name: "Tron RUN/r",
+            image: "tron-run-r.jpg",
+            alternatives: ["Tron"],
         },
     ],
 };
@@ -17919,10 +18176,12 @@ export const CATEGORY_METADATA: Record<Category, CategoryMetadata> = {
   "Anime": AnimeCategory,
   "EU Flags": EuropeanFlagsCategory,
   */
+/*
     "Time Tables": TimesTablesCategory,
     "Fruits": FruitsCategory,
     "Video Game Characters": VideoGameCharactersCategory,
     "Video Games": VideoGamesCategory,
+*/
     "Valorant": ValorantCategory,
     Pokemon: PokemonCategory,
     "Minecraft": MinecraftCategory,
@@ -17952,5 +18211,7 @@ export const CATEGORY_METADATA: Record<Category, CategoryMetadata> = {
     "Boxing Ring Smash Bros": BoxingRingSmashBrosCategory,
     "Mobile Games": MobileGamesCategory,
     "Newcomer Splash Art": NewcomerSplashArtCategory,
+    "Movies in Videogames": MoviesInVideogamesCategory,
+    "Gaming Villains": GamingVillainsCategory,
     "Smash Bros Stages": SmashBrosStagesCategory
 };
