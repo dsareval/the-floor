@@ -2481,6 +2481,267 @@ const FightingGameCharactersCategory: CategoryMetadata = {
     ],
 };
 
+const MoviesInVideogamesCategory: CategoryMetadata = {
+    name: "Movies in Videogames",
+    folder: "movies-in-videogames",
+    examples: [
+        {
+            name: "Lego Jurassic Park",
+            image: "lego-jurassic-park.jpg",
+            alternatives: ["Jurassic Park"],
+        },
+        {
+            name: "Ghostbusters",
+            image: "ghostbusters.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Bolt",
+            image: "bolt.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Shrek 2",
+            image: "shrek-2.jpg",
+            alternatives: ["Shrek"],
+        },
+        {
+            name: "Star Wars",
+            image: "star-wars.png",
+            alternatives: [],
+        },
+        {
+            name: "Disney's Stitch: Experiment 626",
+            image: "disneys-stitch-experiment-626.jpg",
+            alternatives: [],
+        },
+        {
+            name: "Phineas and Ferb: Across the 2nd Dimension",
+            image: "phineas-and-ferb-across-the-2nd-dimension.jpg",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+            {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+        {
+            name: "",
+            image: ".png",
+            alternatives: [],
+        },
+    ],
+};
+
 const QueerGamingCharactersCategory: CategoryMetadata = {
     name: "Queer Gaming Characters",
     folder: "queer-gaming-characters",
